@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Justin Eiskamp is a developer and data analyst building useful software for Apple platforms and the web."
+    />
+    <meta name="theme-color" content="#f2efe7" />
+    <meta property="og:title" content="Justin Eiskamp — Developer & Data Analyst" />
+    <meta
+      property="og:description"
+      content="Useful software, thoughtful interfaces, and practical data tools."
+    />
+    <title>Justin Eiskamp — Developer & Data Analyst</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Justin Eiskamp, home">
+        <span>JE</span>
+        <span class="wordmark-name">Justin Eiskamp</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <a class="header-contact" href="mailto:just.eiskamp@gmail.com">Let’s talk <span>↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-kicker reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          Data Analyst + Developer
+        </div>
+        <h1 id="hero-title" class="reveal">
+          I make complex things<br />
+          <em>feel straightforward.</em>
+        </h1>
+        <div class="hero-bottom reveal">
+          <p>
+            Hi, my name is Justin, I’m just a guy who likes turning dumb ideas and mildly inconvenient problems into apps. Lately, I’ve been building apps for iOS and macOS.
+          </p>
+          <a class="text-link" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-index" aria-hidden="true">01 <span>/</span> 04</div>
+        <div class="hero-orbit" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+        </div>
+      </section>
+
+      <section class="work section-shell" id="work" aria-labelledby="work-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-title">Built to be used.</h2>
+          <p>Independent apps and practical systems, from first sketch to shipped product.</p>
+        </div>
+
+        <div class="project-list">
+          <article class="project project-featured reveal">
+            <div class="project-number">01</div>
+            <div class="project-copy">
+              <div class="project-meta">
+                <span>macOS app</span>
+                <span>Swift</span>
+                <span>2024</span>
+              </div>
+              <h3>Stop:Watch</h3>
+              <p>
+                A focused stopwatch that lives on the Mac desktop. Designed around a single job,
+                it keeps timing close at hand without adding another complicated productivity system.
+              </p>
+              <a
+                class="project-link"
+                href="https://apps.apple.com/us/app/stop-watch/id6478177501?mt=12"
+                target="_blank"
+                rel="noreferrer"
+              >View on the App Store <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="project-art stopwatch-art" aria-hidden="true">
+              <div class="app-window">
+                <div class="window-bar"><i></i><i></i><i></i></div>
+                <div class="timer-face">
+                  <span class="timer-label">STOP:WATCH</span>
+                  <strong>06:33<span>.17</span></strong>
+                  <div class="timer-controls"><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-number">02</div>
+            <div class="project-copy">
+              <div class="project-meta">
+                <span>iOS app</span>
+                <span>Swift + iCloud</span>
+                <span>2024</span>
+              </div>
+              <h3>DoJunkie</h3>
+              <p>
+                A flexible daily to-do app for people who want structure without ceremony. It pairs
+                quick daily tasks with checklists for the larger projects behind them.
+              </p>
+              <a
+                class="project-link"
+                href="https://apps.apple.com/us/app/dojunkie/id6505129048"
+                target="_blank"
+                rel="noreferrer"
+              >View on the App Store <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="project-art task-art" aria-hidden="true">
+              <div class="phone">
+                <div class="phone-speaker"></div>
+                <p>Today</p>
+                <div class="task done"><i></i><span>Plan the week</span></div>
+                <div class="task"><i></i><span>Review project</span></div>
+                <div class="task"><i></i><span>Evening walk</span></div>
+                <span class="add-task">+</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project-data reveal">
+            <div class="project-number">03</div>
+            <div class="project-copy">
+              <div class="project-meta">
+                <span>Data systems</span>
+                <span>Python + AWS</span>
+                <span>2021—2024</span>
+              </div>
+              <h3>From raw files<br />to reliable output.</h3>
+              <p>
+                A suite of 17+ tools for Longs Peak Advisory Services that brought scattered Excel
+                and CSV inputs into repeatable data processing and reporting workflows.
+              </p>
+              <a class="project-link" href="#experience">Read the context <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="project-art data-art" aria-hidden="true">
+              <div class="data-source source-a">.XLSX</div>
+              <div class="data-source source-b">.CSV</div>
+              <div class="data-pipe"></div>
+              <div class="data-process">PY<br /><small>PROCESS</small></div>
+              <div class="data-output"><i></i><i></i><i></i><i></i><span>READY</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experiments section-shell" aria-labelledby="experiments-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experiments</p>
+          <h2 id="experiments-title">Learning by making.</h2>
+        </div>
+        <div class="experiment-grid">
+          <a
+            class="experiment-card reveal"
+            href="https://codepen.io/jeiskamp/pen/PoVvEqZ"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div class="circle-pack" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div>
+              <p>Generative art · p5.js</p>
+              <h3>Circle Pack</h3>
+              <span>Open project ↗</span>
+            </div>
+          </a>
+          <a
+            class="experiment-card party-card reveal"
+            href="https://codepen.io/jeiskamp/pen/bGzyYad"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div class="party-grid" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div>
+              <p>Audio + video · p5.js</p>
+              <h3>Party WebCam</h3>
+              <span>Open project ↗</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="about section-shell" id="about" aria-labelledby="about-title">
+        <div class="portrait-wrap reveal">
+          <img src="assets/justin.jpg" alt="Justin Eiskamp" width="1574" height="2099" />
+          <p>Building independently<br />Always curious</p>
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">A bit about me</p>
+          <h2 id="about-title">The through line is curiosity.</h2>
+          <p class="about-lede">
+            I made my first mobile game at 14. Since then, I’ve moved between code, analytics,
+            operations, and customer experience—following interesting problems wherever they lead.
+          </p>
+          <div class="about-columns">
+            <p>
+              I graduated cum laude in December 2024 with a degree in Business Analytics. That
+              background taught me to look past the surface of a problem: understand the system,
+              find the useful signal, and build something people can actually use.
+            </p>
+            <p>
+              Today I’m most interested in focused software, thoughtful product decisions, and the
+              small details that make technology feel less like work.
+            </p>
+          </div>
+          <ul class="capability-list" aria-label="Capabilities">
+            <li><span>01</span> Apple platform development</li>
+            <li><span>02</span> Data automation & analysis</li>
+            <li><span>03</span> Product thinking</li>
+            <li><span>04</span> Creative coding</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="experience section-shell" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">A practical point of view.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-row reveal">
+            <div class="timeline-date">2025—Present</div>
+            <div><h3>Payroll Specialist</h3><p>City of Highland Park</p></div>
+            <p>Analyze payroll and benefit data, build reporting for senior staff, and automate reconciliation workflows with Python and Excel.</p>
+          </article>
+          <article class="timeline-row reveal">
+            <div class="timeline-date">2024—2025</div>
+            <div><h3>Specialist</h3><p>Apple</p></div>
+            <p>Customer experience, product guidance, and cross-functional support grounded in privacy and trust.</p>
+          </article>
+          <article class="timeline-row reveal">
+            <div class="timeline-date">2021—2024</div>
+            <div><h3>Associate Data Analyst</h3><p>Longs Peak Advisory Services</p></div>
+            <p>Built data tools that automated reporting workflows, reduced manual work, and supported client deadlines.</p>
+          </article>
+          <article class="timeline-row reveal">
+            <div class="timeline-date">2018 + 2019</div>
+            <div><h3>Retail Services Intern</h3><p>CBRE</p></div>
+            <p>Compiled market datasets and prepared demographic, traffic, and site-selection materials.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-shell reveal" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">Have a good problem?</p>
+        <h2 id="contact-title">Let’s figure it out.</h2>
+        <p>I’m always interested in thoughtful products, useful data, and the people building them.</p>
+        <a href="mailto:just.eiskamp@gmail.com">just.eiskamp@gmail.com <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Justin Eiskamp</p>
+      <div>
+        <a href="https://github.com/jeiskamp" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/justin-eiskamp" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://www.threads.com/@justineiskamp" target="_blank" rel="noreferrer">Threads</a>
+      </div>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
