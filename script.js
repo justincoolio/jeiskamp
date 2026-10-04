@@ -1,38 +1,39 @@
-const root = document.documentElement;
-const themeToggle = document.querySelector('.theme-toggle');
-const themeColor = document.querySelector('meta[name="theme-color"]');
-
-function setTheme(theme) {
-  root.dataset.theme = theme;
-  localStorage.setItem('theme', theme);
-  const isDark = theme === 'dark';
-  themeToggle.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} theme`);
-  themeColor.setAttribute('content', isDark ? '#151a17' : '#f2efe7');
+const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+let savedTheme;
+try {
+  const stored = localStorage.getItem('theme');
+  if (stored === 'light' || stored === 'dark') savedTheme = stored;
+} catch {
+  // The toggle still works when browser storage is unavailable.
 }
 
-themeToggle.addEventListener('click', () => {
-  setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#1d5597' : '#ffffff';
+  const toggle = document.querySelector('.theme-toggle');
+  if (toggle) {
+    toggle.hidden = false;
+    toggle.textContent = theme === 'dark' ? 'Light mode' : 'Dark mode';
+    toggle.setAttribute('aria-pressed', String(theme === 'dark'));
+  }
+}
+
+applyTheme(savedTheme || (systemTheme.matches ? 'dark' : 'light'));
+
+systemTheme.addEventListener('change', (event) => {
+  if (!savedTheme) applyTheme(event.matches ? 'dark' : 'light');
 });
 
-setTheme(root.dataset.theme || 'light');
-document.querySelector('#year').textContent = new Date().getFullYear();
-
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-  document.querySelectorAll('.reveal').forEach((element) => element.classList.add('visible'));
-} else {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.12 }
-  );
-
-  document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
-}
+document.addEventListener('DOMContentLoaded', () => {
+  applyTheme(document.documentElement.dataset.theme);
+  document.querySelector('#year').textContent = new Date().getFullYear();
+  document.querySelector('.theme-toggle').addEventListener('click', () => {
+    savedTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(savedTheme);
+    try {
+      localStorage.setItem('theme', savedTheme);
+    } catch {
+      // Preserve the selected theme for this page even without storage.
+    }
+  });
+});

@@ -4,11 +4,19 @@ This document is the content source of truth for redesigning Justin Eiskamp's pe
 
 ## Identity
 
-**Name:** Justin Eiskamp  
-**Professional focus:** Developer and data analyst  
-**Positioning:** Product-minded developer who turns ideas and unruly data into useful, focused tools for Apple platforms and the web.
+**Name:** Justin Eiskamp
+**Professional focus:** Financial analyst in local government
+**Positioning:** Financial analyst connecting local government, financial reporting, and business analytics.
 
-### Current Hero Message
+## Current Design and Content Direction (October 2026)
+
+Use a minimal, single-column page centered in generous desktop margins and filling the mobile width. Light mode uses a white background and #1D5597 blue text. Dark mode uses #1D5597 blue background and white text. Supporting text uses neutral gray (#60666D in light mode, #D8DCE1 in dark mode); names, headings, and links retain the primary blue or white. Follow system appearance by default and offer a saved manual toggle. Keep typography simple with restrained monospace section labels. No drafting graphics, grids, sheet numbers, marketing headlines, or Areas of Work section.
+
+Page order: name and current title; short summary; experience; projects and works; education; contact and links. Prioritize public-sector finance and preserve résumé facts. Group experience by company, showing company name before titles. Show roles most recent first under a shared company heading, with all titles aligned. Do not use promotion lines, dots, or badges. Use thin neutral-gray dividers between the main sections and additional whitespace between companies for readability. Show employment dates as years only on the website; retain precise dates in this reference. Omit individual role summaries from the website. Software is a side hobby linked through GitHub; historical app and experiment details below are reference only. Future budget books and reports may be added when actual public-facing materials are supplied. Do not invent publications or new-role duties.
+
+Justin confirmed a promotion to Financial Analyst at City of Highland Park effective September 2026. His previous Payroll Specialist role is presented as June 2025–August 2026.
+
+### Previous Hero Message (Historical Reference)
 
 **Headline:**
 
@@ -18,7 +26,7 @@ This document is the content source of truth for redesigning Justin Eiskamp's pe
 
 > I'm Justin, a product-minded developer turning ideas and unruly data into useful, focused tools for Apple platforms and the web.
 
-The exact headline may be rewritten to fit a new design direction, but it should preserve the themes of practical problem-solving, clarity, software development, and data analysis.
+The current headline centers practical public finance and clarity. The earlier software positioning below is historical reference.
 
 ## Contact and Profiles
 
@@ -30,13 +38,13 @@ The exact headline may be rewritten to fit a new design direction, but it should
 
 ## Selected Work
 
-The portfolio should prioritize these three projects or bodies of work.
+These historical projects are retained for reference. The live site now prioritizes finance, reporting, and professional experience.
 
 ### Stop:Watch
 
-**Type:** macOS app  
-**Technology:** Swift  
-**Timeline:** 2024-present  
+**Type:** macOS app
+**Technology:** Swift
+**Timeline:** 2024-present
 **Link:** [View on the Mac App Store](https://apps.apple.com/us/app/stop-watch/id6478177501?mt=12)
 
 **Description:**
@@ -47,9 +55,9 @@ The portfolio should prioritize these three projects or bodies of work.
 
 ### DoJunkie
 
-**Type:** iOS app  
-**Technology:** Swift and iCloud  
-**Timeline:** 2024  
+**Type:** iOS app
+**Technology:** Swift and iCloud
+**Timeline:** 2024
 **Link:** [View on the App Store](https://apps.apple.com/us/app/dojunkie/id6505129048)
 
 **Description:**
@@ -60,9 +68,9 @@ The portfolio should prioritize these three projects or bodies of work.
 
 ### Data Processing and Automation
 
-**Type:** Professional data systems  
-**Organization:** Longs Peak Advisory Services  
-**Technology:** Python, Microsoft Excel, AWS EC2, NGINX, pandas, and NumPy  
+**Type:** Professional data systems
+**Organization:** Longs Peak Advisory Services
+**Technology:** Python, Microsoft Excel, AWS EC2, NGINX, pandas, and NumPy
 **Timeline:** 2021-2024
 
 **Description:**
@@ -82,8 +90,8 @@ These projects show Justin's interest in creative coding and learning through ex
 
 ### Circle Pack
 
-**Type:** Generative art  
-**Technology:** p5.js and mathematics  
+**Type:** Generative art
+**Technology:** p5.js and mathematics
 **Link:** [Open Circle Pack on CodePen](https://codepen.io/jeiskamp/pen/PoVvEqZ)
 
 **Description:**
@@ -92,8 +100,8 @@ These projects show Justin's interest in creative coding and learning through ex
 
 ### Party WebCam
 
-**Type:** Interactive audio and video experiment  
-**Technology:** p5.js, webcam input, microphone input, and generative art  
+**Type:** Interactive audio and video experiment
+**Technology:** p5.js, webcam input, microphone input, and generative art
 **Link:** [Open Party WebCam on CodePen](https://codepen.io/jeiskamp/pen/bGzyYad)
 
 **Description:**
@@ -112,10 +120,10 @@ These projects show Justin's interest in creative coding and learning through ex
 
 ### Education
 
-**Degree:** Business Analytics B.B.A.  
-**School:** University of North Texas, Denton, Texas  
-**Graduated:** December 2024  
-**Distinction:** Cum laude  
+**Degree:** Business Analytics B.B.A.
+**School:** University of North Texas, Denton, Texas
+**Graduated:** December 2024
+**Distinction:** Cum laude
 **GPA:** 3.5
 
 Relevant coursework included quantitative decision-making, statistical analysis, forecasting, data mining, and data warehousing.
@@ -147,11 +155,19 @@ Relevant coursework included quantitative decision-making, statistical analysis,
 
 Experience should be presented in reverse chronological order.
 
+### Financial Analyst
+
+**Organization:** City of Highland Park
+**Location:** Highland Park, Illinois
+**Dates:** September 2026-present
+
+Justin confirmed this title and start date in October 2026. Specific new-role responsibilities and accomplishments have not yet been supplied.
+
 ### Payroll Specialist
 
-**Organization:** City of Highland Park  
-**Location:** Highland Park, Illinois  
-**Dates:** June 2025-present
+**Organization:** City of Highland Park
+**Location:** Highland Park, Illinois
+**Dates:** June 2025-August 2026
 
 **Portfolio summary:**
 
@@ -167,8 +183,8 @@ Experience should be presented in reverse chronological order.
 
 ### Specialist
 
-**Organization:** Apple  
-**Location:** Dallas, Texas  
+**Organization:** Apple
+**Location:** Dallas, Texas
 **Dates:** August 2024-April 2025
 
 **Portfolio summary:**
@@ -181,10 +197,10 @@ Experience should be presented in reverse chronological order.
 - Fostered a welcoming, inclusive, and respectful environment.
 - Safeguarded personal information and upheld Apple's data privacy standards.
 
-### Associate Data Analyst / Software Developer
+### Software Developer
 
-**Organization:** Longs Peak Advisory Services  
-**Location:** Longmont, Colorado  
+**Organization:** Longs Peak Advisory Services
+**Location:** Longmont, Colorado
 **Dates:** March 2021-May 2024
 
 **Portfolio summary:**
@@ -198,10 +214,18 @@ Experience should be presented in reverse chronological order.
 - Partnered with clients and internal teams to streamline workflows.
 - Managed concurrent projects with competing priorities and deadlines.
 
-### Retail Services Intern
+### Concession Staff → Assistant Manager
 
-**Organization:** CBRE  
-**Location:** Dallas, Texas  
+**Organization:** Cinemark
+**Location:** Roanoke, Texas
+**Dates:** 2015–2018
+
+Justin began in 2015 as a staff employee in the concession stand, was promoted to Assistant Manager in 2017, and left in 2018. Display Assistant Manager (2017–2018) above Concession Staff (2015–2017) in the grouped company history.
+
+### Associate Intern
+
+**Organization:** CBRE
+**Location:** Dallas, Texas
 **Dates:** Summer internships in 2018 and 2019
 
 **Portfolio summary:**
@@ -216,9 +240,9 @@ Experience should be presented in reverse chronological order.
 
 ### Earlier Experience
 
-**Role:** Assistant Manager  
-**Organization:** Cinemark  
-**Location:** Roanoke, Texas  
+**Role:** Assistant Manager
+**Organization:** Cinemark
+**Location:** Roanoke, Texas
 **Dates:** 2015-2018
 
 This role does not need to appear in every portfolio design, but it may be included in an expanded resume or full career timeline. Responsibilities included employee coaching, staff training, customer experience, and inventory management.
